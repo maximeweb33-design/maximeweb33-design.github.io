@@ -1,30 +1,67 @@
 <!doctype html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Téléchargements · OptiMail</title>
-<meta name="description" content="Espace de téléchargement de la bêta privée d’OptiMail.">
-<style>
-:root { color-scheme: light dark; }
-body { margin: 0; font: 1rem/1.65 system-ui, sans-serif; background: light-dark(#fcfaf8,#18181b); color: light-dark(#27272a,#f4f4f5); }
-main { max-width: 42rem; margin: clamp(2rem, 8vw, 6rem) auto; padding: 0 1.5rem 2rem; }
-h1 { margin: 1rem 0; line-height: 1.15; font-size: clamp(2rem, 6vw, 3rem); }
-a { color: light-dark(#943718,#ffb49d); text-underline-offset: .22em; }
-a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
-.beta-link { display: inline-block; padding: .6rem 1rem; border-radius: .6rem; background: #943718; color: #fff; font-weight: 650; text-decoration: none; }
-.beta-link:hover { background: #782b12; }
-.beta-link:focus-visible { outline-color: light-dark(#943718,#ffb49d); }
-.notice { padding: .8rem 1rem; border: 1px solid light-dark(#e4d7d1,#423b39); border-radius: .75rem; }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Choisis ton installateur OptiMail pour Windows ou macOS et ouvre l’espace bêta avec ta clé d’accès.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
+
+  <title>Téléchargements — OptiMail</title>
+  <link rel="stylesheet" href="./site.css">
 </head>
 <body>
-<main>
-  <a href="./">← Accueil OptiMail</a>
-  <h1>Téléchargements</h1>
-  <p>Les installateurs d’OptiMail seront réservés aux personnes invitées à la bêta privée. Un code sera demandé à l’entrée de l’espace bêta.</p>
-  <p><a class="beta-link" href="https://optimail-downloads.maxime-web33.workers.dev/">Accéder à l’espace bêta</a></p>
-  <p class="notice">L’espace bêta propose OptiMail 1.7.0 pour Windows x64 et ARM64, Mac Intel et Apple Silicon, ainsi qu’un installateur macOS universel. Le code est demandé avant d’y accéder.</p>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site-header wrap">
+  <a class="brand" href="./" aria-label="OptiMail, accueil"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>OptiMail</a>
+  <nav aria-label="Navigation principale">
+    <a href="./#acces">Accès bêta</a>
+    <a href="./#installation">Installation</a>
+    <a class="nav-download" href="./telechargements.html" aria-current="page">Téléchargements</a>
+  </nav>
+</header>
+<main id="contenu">
+  <section class="wrap download-hero" aria-labelledby="titre">
+    <h1 id="titre">Télécharger OptiMail</h1>
+    <p class="lede">OptiMail 1.7.0 est disponible dans l’espace bêta privé. Munis-toi de la clé reçue avec ton invitation.</p>
+    <div class="actions">
+      <a class="button" href="https://optimail-downloads.maxime-web33.workers.dev/">Entrer mon code</a>
+      <a class="text-action" href="mailto:maxime.chaar33@gmail.com?subject=Acc%C3%A8s%20%C3%A0%20la%20b%C3%AAta%20OptiMail">Demander un accès</a>
+    </div>
+  </section>
+  <section class="section wrap" id="versions" aria-labelledby="versions-titre">
+    <div class="section-heading">
+      <h2 id="versions-titre">Choisir le bon fichier</h2>
+      <p>Repère le nom de ton installateur ici, puis sélectionne-le après avoir validé ton code.</p>
+    </div>
+    <div class="platforms">
+  <section class="platform" aria-labelledby="windows">
+    <div class="platform-title"><h3 id="windows">Windows</h3><span>.exe</span></div>
+    <dl>
+      <div><dt>x64</dt><dd>PC avec processeur Intel ou AMD 64 bits.</dd></div>
+      <div><dt>ARM64</dt><dd>PC avec processeur ARM, par exemple Snapdragon.</dd></div>
+    </dl>
+    <p class="platform-help">Regarde <strong>Type du système</strong> dans <strong>Paramètres → Système → À propos</strong>. <a href="https://support.microsoft.com/fr-fr/windows/experience/find-information-about-your-windows-device">Aide Microsoft</a></p>
+  </section>
+  <section class="platform" aria-labelledby="macos">
+    <div class="platform-title"><h3 id="macos">macOS</h3><span>.dmg</span></div>
+    <dl>
+      <div><dt>Apple Silicon</dt><dd>Mac avec une puce Apple de la série M.</dd></div>
+      <div><dt>Intel</dt><dd>Mac avec un processeur Intel.</dd></div>
+      <div><dt>Universel</dt><dd>Fonctionne sur les deux types de Mac. Le fichier est plus volumineux.</dd></div>
+    </dl>
+    <p class="platform-help">Ouvre le <strong>menu Pomme → À propos de ce Mac</strong> et regarde <strong>Puce</strong> ou <strong>Processeur</strong>. <a href="https://support.apple.com/fr-fr/116943">Aide Apple</a></p>
+  </section>
+</div>
+    <p class="guide-link"><a href="./#installation">Lire le guide d’installation et les conseils en cas d’alerte</a></p>
+  </section>
 </main>
+<footer class="site-footer wrap">
+  <span>OptiMail</span>
+  <nav aria-label="Informations légales">
+    <a href="./confidentialite.html">Confidentialité</a>
+    <a href="./conditions.html">Conditions d’utilisation</a>
+  </nav>
+</footer>
 </body>
 </html>

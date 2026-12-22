@@ -1,24 +1,119 @@
 <!doctype html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OptiMail</title>
-<style>
-:root { color-scheme: light dark; }
-body { margin: 0; font: 1rem/1.65 system-ui, sans-serif; background: light-dark(#fcfaf8,#18181b); color: light-dark(#27272a,#f4f4f5); }
-main { max-width: 42rem; margin: clamp(2rem, 8vw, 6rem) auto; padding: 0 1.5rem 2rem; }
-h1 { margin: 0 0 1.25rem; line-height: 1.15; font-size: clamp(2rem, 6vw, 3rem); }
-h2 { margin-top: 1.75rem; font-size: 1.2rem; }
-a { color: light-dark(#943718,#ffb49d); text-underline-offset: .22em; }
-a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
-</style>
-<meta name="google-site-verification" content="LsNpIyUULU2mcHWy0akVqpHEL0mAHWRRlox8wlL3WAA" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="OptiMail réunit tes comptes, tes pièces jointes et ton calendrier sur Windows et macOS. Découvre la bêta privée et le guide d’installation.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="google-site-verification" content="LsNpIyUULU2mcHWy0akVqpHEL0mAHWRRlox8wlL3WAA">
+  <title>OptiMail — Messagerie de bureau</title>
+  <link rel="stylesheet" href="./site.css">
 </head>
-<body><main><h1 id="optimail">OptiMail</h1>
-<p>OptiMail est un client de messagerie de bureau pour Windows et macOS. Il permet de lire et de rédiger des mails, de les organiser et de retrouver leurs pièces jointes. Tu peux aussi garder plusieurs mails ouverts côte à côte et ajouter à ton calendrier local une date repérée dans un message.</p>
-<p>OptiMail conserve une copie locale de ta messagerie sur ton ordinateur. Les résumés et la correction par IA sont facultatifs et utilisent un modèle local.</p>
-<p><a href="./telechargements.html">Téléchargements</a></p>
-<p><a href="./confidentialite.html">Politique de confidentialité</a> · <a href="./conditions.html">Conditions d’utilisation</a></p>
-</main></body>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site-header wrap">
+  <a class="brand" href="./" aria-label="OptiMail, accueil"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>OptiMail</a>
+  <nav aria-label="Navigation principale">
+    <a href="./#acces">Accès bêta</a>
+    <a href="./#installation">Installation</a>
+    <a class="nav-download" href="./telechargements.html">Téléchargements</a>
+  </nav>
+</header>
+<main id="contenu">
+  <section class="hero wrap" aria-labelledby="optimail">
+    <div class="hero-copy">
+      <h1 id="optimail">Vos mails,<br><em>mais mieux.</em></h1>
+      <p class="lede">OptiMail réunit tes comptes de messagerie, tes pièces jointes et ton calendrier dans une app de bureau pour Windows et macOS.</p>
+      <div class="actions">
+        <a class="button" href="./telechargements.html">Voir les téléchargements</a>
+        <a class="text-action" href="#acces">Obtenir une clé d’accès</a>
+      </div>
+    </div>
+    <figure class="preview">
+      <div class="preview-stage" aria-hidden="true">
+        <div class="mail-window">
+          <div class="mail-top"><span class="mail-dots"></span><strong>OptiMail</strong><span>Messagerie</span></div>
+          <div class="mail-columns">
+            <div class="mail-sidebar"><b>Réception</b><span>Favoris</span><span>Envoyés</span><span>Pièces jointes</span></div>
+            <div class="mail-content">
+              <small>Boîte de réception</small>
+              <b>Réunion de projet</b>
+              <p>On se retrouve le 12 juin à 14 h pour faire le point sur le projet.</p>
+              <div class="mail-event"><span>12</span><div><b>Réunion de projet</b><small>Ajouter au calendrier</small></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <figcaption>Illustration de la messagerie et de l’ajout au calendrier.</figcaption>
+    </figure>
+  </section>
+
+  <div class="features wrap">
+    <p><strong>Plusieurs comptes</strong> Retrouve tes messages et tes pièces jointes dans la même app.</p>
+    <p><strong>Lecture côte à côte</strong> Garde plusieurs mails ouverts dans des onglets et des volets.</p>
+    <p><strong>IA locale, au choix</strong> Les résumés et la correction sont facultatifs et tournent sur ton ordinateur.</p>
+  </div>
+
+  <section class="section wrap access" id="acces" aria-labelledby="acces-titre">
+    <div class="section-heading">
+      <h2 id="acces-titre">Entrer dans la bêta</h2>
+      <p>La version 1.7.0 est distribuée sur invitation.</p>
+    </div>
+    <ol class="steps">
+      <li><h3>Obtiens une clé</h3><p>Si tu n’as pas reçu de clé, <a href="mailto:maxime.chaar33@gmail.com?subject=Acc%C3%A8s%20%C3%A0%20la%20b%C3%AAta%20OptiMail">demande un accès à l’équipe OptiMail</a>.</p></li>
+      <li><h3>Ouvre l’espace bêta</h3><p>Passe par la <a href="./telechargements.html">page Téléchargements</a>, puis clique sur « Entrer mon code ».</p></li>
+      <li><h3>Entre le code reçu</h3><p>Valide le code dans l’espace protégé, puis choisis l’installateur adapté à ton ordinateur.</p></li>
+    </ol>
+  </section>
+
+  <section class="section wrap" id="compatibilite" aria-labelledby="compatibilite-titre">
+    <div class="section-heading"><h2 id="compatibilite-titre">Quel installateur choisir ?</h2>
+      <p>Les cinq fichiers installent la même version d’OptiMail. Choisis selon ton système et ton processeur.</p>
+    </div>
+    <div class="platforms">
+  <section class="platform" aria-labelledby="windows">
+    <div class="platform-title"><h3 id="windows">Windows</h3><span>.exe</span></div>
+    <dl>
+      <div><dt>x64</dt><dd>PC avec processeur Intel ou AMD 64 bits.</dd></div>
+      <div><dt>ARM64</dt><dd>PC avec processeur ARM, par exemple Snapdragon.</dd></div>
+    </dl>
+    <p class="platform-help">Regarde <strong>Type du système</strong> dans <strong>Paramètres → Système → À propos</strong>. <a href="https://support.microsoft.com/fr-fr/windows/experience/find-information-about-your-windows-device">Aide Microsoft</a></p>
+  </section>
+  <section class="platform" aria-labelledby="macos">
+    <div class="platform-title"><h3 id="macos">macOS</h3><span>.dmg</span></div>
+    <dl>
+      <div><dt>Apple Silicon</dt><dd>Mac avec une puce Apple de la série M.</dd></div>
+      <div><dt>Intel</dt><dd>Mac avec un processeur Intel.</dd></div>
+      <div><dt>Universel</dt><dd>Fonctionne sur les deux types de Mac. Le fichier est plus volumineux.</dd></div>
+    </dl>
+    <p class="platform-help">Ouvre le <strong>menu Pomme → À propos de ce Mac</strong> et regarde <strong>Puce</strong> ou <strong>Processeur</strong>. <a href="https://support.apple.com/fr-fr/116943">Aide Apple</a></p>
+  </section>
+</div>
+  </section>
+
+  <section class="section wrap" id="installation" aria-labelledby="installation-titre">
+    <div class="section-heading"><h2 id="installation-titre">Installer OptiMail</h2>
+      <p>Commence par récupérer le fichier adapté à ton ordinateur dans l’espace bêta.</p>
+    </div>
+    <div class="install-grid">
+      <section><h3>Sur Windows</h3><p>Ouvre le fichier <strong>.exe</strong> et suis l’assistant d’installation. Lance ensuite OptiMail depuis le menu Démarrer.</p></section>
+      <section><h3>Sur macOS</h3><p>Ouvre le fichier <strong>.dmg</strong>, lance <strong>Gestionnaire OptiMail</strong> et choisis <strong>Installer</strong>. Tu retrouveras OptiMail dans Applications.</p></section>
+    </div>
+    <aside class="notice" aria-labelledby="alertes">
+      <h3 id="alertes">Si le système affiche un avertissement</h3>
+      <p>L’installateur Windows de cette bêta est distribué sans signature d’éditeur. Le gestionnaire macOS n’est pas notarié par Apple. Windows SmartScreen ou macOS Gatekeeper peuvent donc bloquer l’ouverture.</p>
+      <p>Vérifie que le fichier vient de l’espace bêta officiel. Garde les protections activées. Si le système signale un logiciel malveillant, un fichier endommagé ou une alerte que tu ne reconnais pas, arrête l’installation et <a href="mailto:maxime.chaar33@gmail.com?subject=Acc%C3%A8s%20%C3%A0%20la%20b%C3%AAta%20OptiMail">contacte l’équipe OptiMail</a>.</p>
+      <div class="reference-links"><a href="https://support.microsoft.com/fr-fr/windows/security/windows-security/app-browser-control-in-the-windows-security-app">Assistance Microsoft</a><a href="https://support.apple.com/fr-fr/102445">Assistance Apple</a></div>
+    </aside>
+  </section>
+</main>
+<footer class="site-footer wrap">
+  <span>OptiMail</span>
+  <nav aria-label="Informations légales">
+    <a href="./confidentialite.html">Confidentialité</a>
+    <a href="./conditions.html">Conditions d’utilisation</a>
+  </nav>
+</footer>
+</body>
 </html>
