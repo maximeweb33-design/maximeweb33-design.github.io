@@ -5,15 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="OptiMail réunit tes comptes, tes pièces jointes et ton calendrier sur Windows et macOS. Découvre la bêta privée et le guide d’installation.">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="google-site-verification" content="LsNpIyUULU2mcHWy0akVqpHEL0mAHWRRlox8wlL3WAA">
   <title>OptiMail — Messagerie de bureau</title>
+  <link rel="icon" href="./optimail.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./site.css">
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
 <header class="site-header wrap">
-  <a class="brand" href="./" aria-label="OptiMail, accueil"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>OptiMail</a>
+  <a class="brand" href="./" aria-label="OptiMail, accueil"><img class="brand-icon" src="./optimail.svg" alt="" width="34" height="34">OptiMail</a>
   <nav aria-label="Navigation principale">
     <a href="./#acces">Accès bêta</a>
     <a href="./#installation">Installation</a>
@@ -24,36 +25,14 @@
   <section class="hero" aria-labelledby="optimail">
     <div class="wrap hero-inner">
       <div class="hero-copy">
-        <h1 id="optimail">Vos mails, <br><em>mais mieux.</em></h1>
+        <h1 id="optimail">Vos mails,<br>mais mieux.</h1>
         <p class="lede">Une seule app de bureau pour retrouver tes messages et tes pièces jointes, et ajouter une date à ton calendrier. Sur Windows et macOS.</p>
         <div class="actions">
           <a class="button" href="./telechargements.html">Voir les téléchargements</a>
           <a class="text-action" href="#acces">Comment accéder à la bêta</a>
         </div>
       </div>
-      <figure class="preview">
-        <div class="preview-stage" aria-hidden="true">
-          <div class="mail-window">
-            <div class="mail-top"><span class="mark"><i></i><i></i><i></i></span><strong>OptiMail</strong><span>Messagerie</span></div>
-            <div class="mail-columns">
-              <div class="mail-sidebar"><b>Réception</b><span>Favoris</span><span>Envoyés</span><span>Pièces jointes</span></div>
-              <div class="mail-list">
-                <strong>Réception</strong>
-                <div class="mail-item current"><small>Camille</small><b>Réunion de projet</b></div>
-                <div class="mail-item"><small>Lou</small><b>Documents partagés</b></div>
-                <div class="mail-item"><small>Noa</small><b>Planning de juin</b></div>
-              </div>
-              <div class="mail-content">
-                <small>Camille</small>
-                <b>Réunion de projet</b>
-                <p>On se retrouve le 12 juin à 14 h pour faire le point sur le projet.</p>
-                <div class="mail-event"><span>12</span><div><b>Réunion de projet</b><small>Ajouter au calendrier</small></div></div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <figcaption>Illustration de la messagerie et de l’ajout au calendrier.</figcaption>
-      </figure>
+      <img class="hero-icon" src="./optimail.svg" alt="" width="224" height="224">
     </div>
   </section>
 
