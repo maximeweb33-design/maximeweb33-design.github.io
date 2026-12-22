@@ -12,6 +12,9 @@ main { max-width: 42rem; margin: clamp(2rem, 8vw, 6rem) auto; padding: 0 1.5rem 
 h1 { margin: 1rem 0; line-height: 1.15; font-size: clamp(2rem, 6vw, 3rem); }
 a { color: light-dark(#943718,#ffb49d); text-underline-offset: .22em; }
 a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.beta-link { display: inline-block; padding: .6rem 1rem; border-radius: .6rem; background: #943718; color: #fff; font-weight: 650; text-decoration: none; }
+.beta-link:hover { background: #782b12; }
+.beta-link:focus-visible { outline-color: light-dark(#943718,#ffb49d); }
 .notice { padding: .8rem 1rem; border: 1px solid light-dark(#e4d7d1,#423b39); border-radius: .75rem; }
 </style>
 </head>
@@ -20,7 +23,8 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
   <a href="./">← Accueil OptiMail</a>
   <h1>Téléchargements</h1>
   <p>Les installateurs d’OptiMail seront réservés aux personnes invitées à la bêta privée. Un code sera demandé à l’entrée de l’espace bêta.</p>
-  <p class="notice">L’espace bêta est en préparation. Aucun installateur n’est disponible sur cette page.</p>
+  <p><a class="beta-link" href="https://optimail-downloads.maxime-web33.workers.dev/">Accéder à l’espace bêta</a></p>
+  <p class="notice">Aucun installateur n’est disponible pour le moment.</p>
 </main>
 </body>
 </html>
