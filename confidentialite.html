@@ -31,7 +31,10 @@
       <p>Sur cette page</p>
       <ul>
         <li><a href="#messagerie">Messagerie</a></li>
+        <li><a href="#gmail">Gmail</a></li>
         <li><a href="#google-agenda">Google Agenda</a></li>
+        <li><a href="#utilisation-donnees-google">Utilisation et partage des données Google</a></li>
+        <li><a href="#retrait-et-suppression">Retirer l’accès et supprimer les copies locales</a></li>
       </ul>
     </nav>
     <article class="legal-copy" aria-labelledby="politique-de-confidentialite-doptimail">
@@ -39,11 +42,26 @@
         <h2 id="messagerie">Messagerie</h2>
         <p>OptiMail se connecte au fournisseur de messagerie que tu configures pour synchroniser tes mails et envoyer les messages que tu confirmes. L’application conserve une copie locale des messages synchronisés, des brouillons et des réglages dans le dossier de données de l’app. Si tu choisis de mémoriser ton mot de passe, il est conservé dans le coffre-fort du système.</p>
       </section>
+      <section class="legal-section" aria-labelledby="gmail">
+        <h2 id="gmail">Gmail</h2>
+        <p>La connexion à Gmail est facultative et passe par le consentement Google dans ton navigateur. OptiMail demande l’autorisation <code>https://mail.google.com/</code> pour se connecter à Gmail via IMAP et SMTP. L’application utilise cet accès pour synchroniser et afficher les messages, leurs expéditeurs, destinataires et pièces jointes, gérer les brouillons et les actions synchronisées que tu choisis, et envoyer les messages que tu confirmes.</p>
+        <p>OptiMail conserve les copies des messages synchronisés, les brouillons et les réglages sur ton ordinateur. Quand tu envoies un mail, son contenu et ses pièces jointes sont transmis directement à Gmail pour que Google remette le message aux destinataires.</p>
+      </section>
       <section class="legal-section" aria-labelledby="google-agenda">
         <h2 id="google-agenda">Google Agenda</h2>
-        <p>La connexion à Google Agenda est facultative. Lorsque tu l’autorises dans le navigateur, OptiMail peut récupérer la liste de tes agendas et les informations nécessaires pour identifier l’agenda principal et distinguer les agendas modifiables de ceux en lecture seule. La demande d’autorisation prévoit aussi la lecture et la modification des événements et la création d’un agenda dédié pour la synchronisation en cours de développement. La version actuelle du connecteur affiche la liste des agendas.</p>
-        <p>OptiMail conserve le jeton de reconnexion dans le coffre-fort de ton ordinateur. Les demandes relatives aux agendas partent de ton ordinateur vers Google. Les données Google ne sont pas transmises à un serveur OptiMail et ne sont pas utilisées pour la publicité ou l’entraînement de modèles d’IA.</p>
-        <p>Tu peux révoquer l’autorisation à tout moment dans les <a href="https://myaccount.google.com/connections">connexions de ton compte Google</a>.</p>
+        <p>La connexion à Google Agenda est facultative et fait l’objet d’un consentement séparé. OptiMail lit les noms, identifiants et droits d’accès de tes agendas pour te laisser choisir lesquels afficher. L’application récupère les événements des agendas sélectionnés, notamment leurs titres, dates et horaires.</p>
+        <p>Quand tu crées, modifies ou supprimes un événement dans un agenda Google depuis OptiMail, la demande est envoyée à Google. OptiMail peut aussi créer un agenda secondaire à ta demande. Si tu ajoutes une date depuis un mail, le lien vers le message d’origine reste sur ton ordinateur. Si tu actives le cache du calendrier, une copie des événements synchronisés est aussi conservée localement.</p>
+      </section>
+      <section class="legal-section" aria-labelledby="utilisation-donnees-google">
+        <h2 id="utilisation-donnees-google">Utilisation et partage des données Google</h2>
+        <p>Les connexions à Gmail et Google Agenda s’effectuent directement entre l’application sur ton ordinateur et les services de Google. Le site d’OptiMail et le portail de téléchargement ne reçoivent ni le contenu de tes mails ou agendas, ni tes jetons Google. Les jetons de reconnexion sont conservés dans le coffre-fort du système.</p>
+        <p>Les données Google sont utilisées pour fournir les fonctions de messagerie et de calendrier d’OptiMail. Elles ne sont ni vendues, ni utilisées pour la publicité ou pour entraîner des modèles d’IA. Si tu utilises le résumé ou la correction facultatifs, le traitement passe par un modèle Ollama local sur ton ordinateur.</p>
+        <p>L’utilisation par OptiMail des informations reçues via les API Google respecte les <a href="https://developers.google.com/terms/api-services-user-data-policy#limited-use">règles de Google sur les données utilisateur</a>, y compris les exigences d’utilisation limitée.</p>
+      </section>
+      <section class="legal-section" aria-labelledby="retrait-et-suppression">
+        <h2 id="retrait-et-suppression">Retirer l’accès et supprimer les copies locales</h2>
+        <p>Tu peux révoquer l’autorisation à tout moment dans les <a href="https://myaccount.google.com/connections">connexions de ton compte Google</a>. La révocation arrête l’accès aux services Google. Les copies déjà synchronisées restent sur l’appareil jusqu’à leur suppression.</p>
+        <p>Pour effacer les copies de mails, les brouillons locaux, les réglages et les identifiants de messagerie enregistrés pour un compte, ouvre <strong>Paramètres → Comptes de messagerie</strong>, développe le compte concerné puis choisis <strong>Supprimer les données</strong>. Pour effacer les copies locales des événements Google, désactive le cache dans <strong>Paramètres → Calendriers</strong> pour chaque boîte qui l’utilise. Ces actions suppriment les copies locales. Les messages et les événements qui se trouvent chez Google se gèrent dans Gmail ou Google Agenda.</p>
       </section>
     </article>
   </div>
